@@ -1,4 +1,4 @@
-ㅤremaking ready me
+ㅤremaking read me
 
 
 ׅ    ۫   𓏼    ׄ   ♡゙    ̹ ̜     ![profile visitors shii](https://komarev.com/ghpvc/?username=eomseonghyeonholic)
